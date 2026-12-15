@@ -60,7 +60,7 @@ See the [Releases](https://github.com/dragonscale-ai/rustic-studio/releases) pag
 ## Support
 
 - **Website:** [dragonscale.ai](https://dragonscale.ai)
-- **Issues:** For bug reports or feature requests, please contact us via our website.
+- **Issues:** For bug reports or feature requests, please [file a GitHub issue](https://github.com/dragonscale-ai/rustic-studio/issues).
 
 ---
 
